@@ -1,0 +1,26 @@
+ Weekly Activity Log
+
+Name: Zainab Ijaz  
+Assignment: Python Assignment 01  
+Week: 01
+
+ Work Completed:
+
+During this week, I worked on my first Python assignment. I completed the following tasks:
+
+- Created my Intern ID Card using Python variables.
+- Practiced converting string values into integers.
+- Made a course fee calculator using user input.
+- Created a Celsius to Fahrenheit temperature converter.
+- Checked whether a number is even or odd.
+- Made a simple exam score grading program.
+- Practiced checking dataset size using conditions.
+- Also completed the bonus task of a simple calculator.
+
+ What I Learned:
+
+I learned how to use variables, data types, type casting, input functions, arithmetic operators and conditional statements in Python.
+
+ Progress:
+
+I completed all seven tasks and the bonus task. I also uploaded my assignment notebook to GitHub.
